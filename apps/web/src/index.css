@@ -190,7 +190,12 @@ body {
   display: flex;
   align-items: center;
   gap: 5px;
-  max-width: calc(100% - 8px);
+  box-sizing: border-box;
+  /* A track can still be narrower than a chip's own border and padding -- in a
+   * narrow window, or at the "max" detail setting. Clip rather than letting the
+   * dot and name paint over the neighbouring track. */
+  overflow: hidden;
+  min-width: 0;
   padding: 1px 6px;
   font-size: 11px;
   line-height: 1.3;
@@ -206,12 +211,10 @@ body {
   outline-offset: 1px;
   opacity: 1;
 }
+/* Left-hand columns sit left of the axis, so their markers point right: dot
+ * on the axis-facing side, name trailing away from it. */
 .side-left .event-point {
-  right: 4px;
   flex-direction: row-reverse;
-}
-.side-right .event-point {
-  left: 4px;
 }
 .event-dot {
   flex: none;

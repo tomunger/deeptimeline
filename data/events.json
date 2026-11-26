@@ -1065,6 +1065,860 @@
         { "label": "Wikipedia-Great Acceleration", "url": "https://en.wikipedia.org/wiki/Great_Acceleration" }
       ],
       "source": "Strata: Stories from Deep Time — Laura Poppick"
+    },
+    {
+      "id": "jack-hills-zircons",
+      "name": "Oldest known minerals (Jack Hills zircons)",
+      "category": "geological",
+      "startYear": -4399997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "Detrital **zircon** grains from the Jack Hills of Western Australia, the oldest known fragments of Earth, reach **4.40 billion years** — older than any surviving rock, having been weathered out of a vanished parent and recycled into a much younger sandstone.\n\nTheir oxygen isotopes carry a surprise: ratios consistent with crystallisation from magma that had interacted with **liquid water** at the surface. If that reading holds, the late Hadean was not a planet-wide magma ocean but a world with cool crust and standing water within ~150 million years of Earth's formation — the *Cool Early Earth* hypothesis.",
+      "links": [
+        { "label": "Wikipedia-Jack Hills", "url": "https://en.wikipedia.org/wiki/Jack_Hills" },
+        { "label": "Wikipedia-Zircon", "url": "https://en.wikipedia.org/wiki/Zircon" },
+        { "label": "Wikipedia-Hadean", "url": "https://en.wikipedia.org/wiki/Hadean" }
+      ]
+    },
+    {
+      "id": "luca",
+      "name": "Last Universal Common Ancestor",
+      "category": "biological",
+      "startYear": -4199997974,
+      "precision": "mya",
+      "importance": 3,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "**LUCA** is not the first life but the most recent organism from which every living thing descends — the root of the tree. It can be partly reconstructed from genes shared by all three domains: a cell with DNA, ribosomes, ATP synthase and a few hundred core genes, probably already more complex than the simplest life that preceded it.\n\n**Disputed — the date especially.** A 2024 molecular-clock analysis placed LUCA at about **4.2 billion years ago**, startlingly early; other estimates fall between 3.9 and 3.5 Ga. Note the tension with the *First life* entry: the oldest widely accepted fossil evidence is ~3.7 Ga, so on the early datings LUCA predates any physical trace of it by half a billion years. Molecular clocks and rocks are not yet telling the same story.",
+      "links": [
+        { "label": "Wikipedia-LUCA", "url": "https://en.wikipedia.org/wiki/Last_universal_common_ancestor" },
+        { "label": "Wikipedia-Abiogenesis", "url": "https://en.wikipedia.org/wiki/Abiogenesis" }
+      ]
+    },
+    {
+      "id": "late-heavy-bombardment",
+      "name": "Late Heavy Bombardment",
+      "category": "geological",
+      "startYear": -4099997974,
+      "endYear": -3799997974,
+      "precision": "mya",
+      "importance": 3,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "A proposed spike in asteroid impacts across the inner solar system roughly **4.1 to 3.8 billion years ago**, inferred from the clustered ages of lunar impact melts brought back by Apollo. In the *Nice model* it is caused by the giant planets migrating and destabilising the asteroid belt.\n\n**Disputed.** The lunar age clustering may be a sampling artefact — most Apollo samples come from a small region, possibly all splashed out by the single Imbrium impact. Many workers now favour a smoothly declining tail of accretion with no cataclysm at all. The distinction matters for life: a terminal cataclysm would have sterilised or near-sterilised the surface just before the oldest evidence of life appears.",
+      "links": [
+        { "label": "Wikipedia-Late Heavy Bombardment", "url": "https://en.wikipedia.org/wiki/Late_Heavy_Bombardment" },
+        { "label": "Wikipedia-Nice model", "url": "https://en.wikipedia.org/wiki/Nice_model" }
+      ]
+    },
+    {
+      "id": "acasta-gneiss",
+      "name": "Oldest surviving rock (Acasta Gneiss)",
+      "category": "geological",
+      "startYear": -4029997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "The **Acasta Gneiss** of the Slave Craton, Northwest Territories, Canada, dated to about **4.03 billion years**, is the oldest intact rock known on Earth — as opposed to the older Jack Hills zircons, which are loose mineral grains. It marks the earliest surviving piece of continental crust.\n\nAn older claim exists: rocks of the **Nuvvuagittuq greenstone belt** in Quebec have been dated at ~4.28 Ga by one isotopic method, but the result depends on a contested interpretation of samarium–neodymium systematics and is not generally accepted.",
+      "links": [
+        { "label": "Wikipedia-Acasta Gneiss", "url": "https://en.wikipedia.org/wiki/Acasta_Gneiss" },
+        { "label": "Wikipedia-Nuvvuagittuq", "url": "https://en.wikipedia.org/wiki/Nuvvuagittuq_greenstone_belt" }
+      ]
+    },
+    {
+      "id": "banded-iron-formations",
+      "name": "Banded iron formations",
+      "category": "geological",
+      "startYear": -3799997974,
+      "endYear": -1799997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "Thinly laminated rocks alternating iron oxide with silica, deposited from about **3.8 to 1.8 billion years ago** and peaking around 2.5 Ga, just before and during the Great Oxidation Event. They can only form in an ocean whose deep water carries dissolved **ferrous iron** — impossible once the sea is oxygenated — so their disappearance is itself a record of a changed planet.\n\nMost of the world's iron ore comes from them, which means the steel in modern civilisation is a direct product of the oxygenation of the Precambrian ocean.",
+      "links": [
+        { "label": "Wikipedia-Banded iron formation", "url": "https://en.wikipedia.org/wiki/Banded_iron_formation" }
+      ]
+    },
+    {
+      "id": "anoxygenic-photosynthesis",
+      "name": "Anoxygenic photosynthesis",
+      "category": "biological",
+      "startYear": -3499997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "Photosynthesis comes first in a form that releases **no oxygen**. Purple and green sulfur bacteria strip electrons from hydrogen sulfide or dissolved ferrous iron rather than from water, producing sulfur or rust instead of O₂.\n\nEvidence comes from ~3.5 Ga stromatolites in the Dresser Formation of the Pilbara, Western Australia, and from carbon-isotope signatures of biological carbon fixation. Splitting *water* — far harder, and the step that eventually poisons and remakes the atmosphere — arrives hundreds of millions of years later.",
+      "links": [
+        { "label": "Wikipedia-Anoxygenic photosynthesis", "url": "https://en.wikipedia.org/wiki/Anoxygenic_photosynthesis" },
+        { "label": "Wikipedia-Stromatolite", "url": "https://en.wikipedia.org/wiki/Stromatolite" }
+      ]
+    },
+    {
+      "id": "oxygenic-photosynthesis",
+      "name": "Oxygenic photosynthesis (cyanobacteria)",
+      "category": "biological",
+      "startYear": -2999997974,
+      "endYear": -2399997974,
+      "precision": "mya",
+      "importance": 2,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "**Cyanobacteria** evolve photosystem II and begin splitting water, releasing free oxygen as waste. This is arguably the single most consequential metabolic innovation in Earth's history: it rewrote the atmosphere, the ocean's chemistry, the mineral kingdom and every subsequent ecosystem.\n\n**Disputed — when.** Estimates span **3.0 to 2.4 billion years ago**. Woody Fischer's position is that the rise of oxygen simply *is* the rise of cyanobacteria, which would put this at ~2.4 Ga, coincident with the *Great Oxidation Event*. Against that, some thirty sites preserve geochemical \"whiffs of oxygen\" hundreds of millions of years earlier; if any hold up, cyanobacteria long predate the oxygenation of the air and something else was keeping oxygen from accumulating. See the *Great Oxidation Event* entry for the competing explanations.",
+      "links": [
+        { "label": "Wikipedia-Oxygenic photosynthesis", "url": "https://en.wikipedia.org/wiki/Photosynthesis#Oxygenic_photosynthesis" },
+        { "label": "Wikipedia-Cyanobacteria", "url": "https://en.wikipedia.org/wiki/Cyanobacteria" }
+      ]
+    },
+    {
+      "id": "kenorland",
+      "name": "Kenorland supercontinent",
+      "category": "geological",
+      "startYear": -2719997974,
+      "endYear": -2099997974,
+      "precision": "mya",
+      "importance": 2,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "One of the earliest proposed supercontinents, assembled around **2.72 billion years ago** and rifting apart from ~2.5 to 2.1 Ga. Its breakup is one candidate trigger for the *Huronian glaciation* and the *Great Oxidation Event*: new continental margins, more weathering, more nutrient flux to the sea.\n\n**Disputed.** The Archean continental record is fragmentary and reconstructions disagree. Competing models replace Kenorland with two or more smaller landmasses — **Superia** and **Sclavia** — assembled and broken up at different times. The existence of any true Archean supercontinent is not settled.",
+      "links": [
+        { "label": "Wikipedia-Kenorland", "url": "https://en.wikipedia.org/wiki/Kenorland" },
+        { "label": "Wikipedia-Supercontinent", "url": "https://en.wikipedia.org/wiki/Supercontinent" }
+      ]
+    },
+    {
+      "id": "lomagundi-jatuli",
+      "name": "Lomagundi–Jatuli event",
+      "category": "geological",
+      "startYear": -2219997974,
+      "endYear": -2059997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "The largest and longest **positive carbon-isotope excursion** in the geological record, running roughly **2.22 to 2.06 billion years ago**. Carbonates worldwide are enriched in ¹³C, which implies organic carbon was being buried on an enormous scale — and buried organic carbon means oxygen left over.\n\nSome reconstructions put atmospheric oxygen at or above modern levels during the excursion: an **oxygen overshoot** immediately after the Great Oxidation Event, followed by a collapse back to very low levels for the next billion years. If so, the oxygenation of the atmosphere was not a ramp but a spike and a crash.",
+      "links": [
+        { "label": "Wikipedia-Lomagundi-Jatuli", "url": "https://en.wikipedia.org/wiki/Lomagundi_event" },
+        { "label": "Wikipedia-Carbon isotope excursion", "url": "https://en.wikipedia.org/wiki/Carbon_isotope_excursion" }
+      ]
+    },
+    {
+      "id": "francevillian-biota",
+      "name": "Francevillian biota",
+      "category": "biological",
+      "startYear": -2099997974,
+      "precision": "mya",
+      "importance": 4,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "Centimetre-scale, lobed pyritic fossils from the Francevillian Basin of **Gabon**, dated to about **2.1 billion years** and reported in 2010 as colonial multicellular organisms — if accepted, they would predate the next multicellular fossils by well over a billion years.\n\n**Heavily disputed.** Critics read them as abiotic pyrite concretions or microbial mats, not organisms, and point out they come from a short interval with no descendants and no successors. They are included here as a reminder of how thin the Proterozoic fossil record is, and how much weight single localities carry.",
+      "links": [
+        { "label": "Wikipedia-Francevillian biota", "url": "https://en.wikipedia.org/wiki/Francevillian_biota" }
+      ]
+    },
+    {
+      "id": "mitochondrial-endosymbiosis",
+      "name": "Mitochondrial endosymbiosis",
+      "category": "biological",
+      "startYear": -1799997974,
+      "precision": "mya",
+      "importance": 2,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "An archaeal host cell engulfs — or is invaded by — an **alphaproteobacterium**, and instead of digesting it keeps it. The guest becomes the **mitochondrion**, retaining its own genome and double membrane to this day. Aerobic respiration releases roughly an order of magnitude more energy per unit of carbon than fermentation, and Nick Lane argues this single merger is what made large, gene-rich, complex cells energetically possible at all.\n\n**Disputed — both the date and the order.** *Mitochondria-early* models make the merger the event that created the eukaryotic cell; *mitochondria-late* models have a already-complex proto-eukaryote acquire it afterwards. Estimates cluster between 2.0 and 1.6 Ga. Compare the *First eukaryotes* entry at ~1.65 Ga: on the early view these are the same event.",
+      "links": [
+        { "label": "Wikipedia-Symbiogenesis", "url": "https://en.wikipedia.org/wiki/Symbiogenesis" },
+        { "label": "Wikipedia-Mitochondrion", "url": "https://en.wikipedia.org/wiki/Mitochondrion" },
+        { "label": "Wikipedia-Eukaryogenesis", "url": "https://en.wikipedia.org/wiki/Eukaryote#Origin_of_eukaryotes" }
+      ]
+    },
+    {
+      "id": "columbia-supercontinent",
+      "name": "Columbia (Nuna) supercontinent",
+      "category": "geological",
+      "startYear": -1799997974,
+      "endYear": -1349997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "Also called **Nuna**, assembled around **1.8 billion years ago** and fragmenting from ~1.5 to 1.35 Ga — the best-supported supercontinent before Rodinia. Laurentia (the core of North America) sat at its centre, with Baltica, Siberia, Australia and parts of what is now Antarctica and South America around it.\n\nIts long, quiet existence coincides with the start of the *Boring Billion*.",
+      "links": [
+        { "label": "Wikipedia-Columbia", "url": "https://en.wikipedia.org/wiki/Columbia_(supercontinent)" }
+      ]
+    },
+    {
+      "id": "boring-billion",
+      "name": "The Boring Billion",
+      "category": "geological",
+      "startYear": -1799997974,
+      "endYear": -799997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "Roughly **1.8 to 0.8 billion years ago**: a billion years with no glaciations, no excursions in the carbon record, little change in sea-level chemistry and almost no evolutionary innovation. Oxygen sits at perhaps 1–10% of modern levels; the deep ocean is anoxic and sulfidic — the **Canfield ocean** — which locks up trace metals like molybdenum that nitrogen-fixing enzymes need.\n\nThat combination is one proposed explanation for the stasis: eukaryotes existed but were held at the margins by a shortage of oxygen and nutrients, and only the breakup of Rodinia and the Neoproterozoic oxygenation released them. A quarter of Earth's history in which, as far as the rocks record, nothing much happened — which is itself worth remembering.",
+      "links": [
+        { "label": "Wikipedia-Boring Billion", "url": "https://en.wikipedia.org/wiki/Boring_Billion" },
+        { "label": "Wikipedia-Canfield ocean", "url": "https://en.wikipedia.org/wiki/Canfield_ocean" }
+      ]
+    },
+    {
+      "id": "plastid-endosymbiosis",
+      "name": "Plastid endosymbiosis (origin of algae)",
+      "category": "biological",
+      "startYear": -1549997974,
+      "precision": "mya",
+      "importance": 3,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "A eukaryotic cell takes up a **cyanobacterium** and keeps it. The captive becomes the **chloroplast**, and every alga and land plant alive today descends from that one merger — photosynthesis enters the eukaryotic world not by invention but by acquisition.\n\nEstimates for the primary endosymbiosis cluster around **1.6 to 1.5 billion years ago**, constrained loosely by fossils like the ~1.6 Ga Rafatazmia from India and by molecular clocks; the uncertainty is large. Plastids were later passed on again through *secondary* and *tertiary* endosymbioses, which is why diatoms and dinoflagellates carry chloroplasts wrapped in extra membranes.",
+      "links": [
+        { "label": "Wikipedia-Chloroplast", "url": "https://en.wikipedia.org/wiki/Chloroplast" },
+        { "label": "Wikipedia-Archaeplastida", "url": "https://en.wikipedia.org/wiki/Archaeplastida" }
+      ]
+    },
+    {
+      "id": "origin-of-sex",
+      "name": "Earliest evidence of sex",
+      "category": "biological",
+      "startYear": -1046997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "***Bangiomorpha pubescens***, a red alga from the Hunting Formation of Somerset Island, Arctic Canada, dated to about **1.05 billion years**. It is the oldest fossil to show clearly differentiated cell types and specialised reproductive structures — and therefore the oldest direct evidence of **sexual reproduction**, and of complex multicellularity.\n\nIt is also the oldest fossil assignable to a living group at the species level. Sex matters out of proportion to its antiquity: recombination lets selection act on combinations of mutations rather than one lineage at a time, and every subsequent eukaryotic radiation runs on it.",
+      "links": [
+        { "label": "Wikipedia-Bangiomorpha", "url": "https://en.wikipedia.org/wiki/Bangiomorpha" },
+        { "label": "Wikipedia-Evolution of sexual reproduction", "url": "https://en.wikipedia.org/wiki/Evolution_of_sexual_reproduction" }
+      ]
+    },
+    {
+      "id": "great-unconformity",
+      "name": "The Great Unconformity",
+      "category": "geological",
+      "startYear": -719997974,
+      "endYear": -519997974,
+      "precision": "mya",
+      "importance": 3,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "Across much of the world, Cambrian sandstones rest directly on Precambrian basement with **hundreds of millions of years of rock simply missing** — in places several kilometres of it. John Wesley Powell named it in the Grand Canyon in 1869, where Cambrian Tapeats Sandstone lies on 1.7 Ga Vishnu Schist.\n\nThe erosion is usually placed in the Neoproterozoic, roughly **720 to 520 Ma**, overlapping the Snowball Earth glaciations. **Disputed — the cause.** One view has continental ice sheets scouring the continents down to bedrock, with the stripped sediment flooding the ocean with nutrients and helping to set off the Cambrian explosion. Others argue the gap is diachronous, assembled from many separate local erosion events, and that no single global mechanism is needed.",
+      "links": [
+        { "label": "Wikipedia-Great Unconformity", "url": "https://en.wikipedia.org/wiki/Great_Unconformity" },
+        { "label": "Wikipedia-Snowball Earth", "url": "https://en.wikipedia.org/wiki/Snowball_Earth" }
+      ]
+    },
+    {
+      "id": "first-vertebrates",
+      "name": "First vertebrates",
+      "category": "biological",
+      "startYear": -517997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "The oldest known vertebrates — ***Myllokunmingia*** and ***Haikouichthys*** — are jawless, finger-length, eel-like animals from the **Chengjiang** lagerstätte of Yunnan, China, about **518 million years ago**. They have a head, paired eyes, gill pouches and a notochord stiffening the body, with traces of a cartilaginous skull.\n\nThey arrive within the Cambrian explosion rather than after it: the chordate body plan is one of the many assembled in that interval, not a late refinement of it. Everything with a backbone — fish, dinosaurs, us — descends from animals of roughly this kind.",
+      "links": [
+        { "label": "Wikipedia-Myllokunmingia", "url": "https://en.wikipedia.org/wiki/Myllokunmingia" },
+        { "label": "Wikipedia-Haikouichthys", "url": "https://en.wikipedia.org/wiki/Haikouichthys" },
+        { "label": "Wikipedia-Chengjiang", "url": "https://en.wikipedia.org/wiki/Chengjiang_biota" }
+      ]
+    },
+    {
+      "id": "gobe",
+      "name": "Great Ordovician Biodiversification Event",
+      "category": "biological",
+      "startYear": -484997974,
+      "endYear": -444997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "The **GOBE**, roughly **485 to 445 million years ago**: marine diversity roughly triples at the family and genus level, without any comparable burst of new body plans. Where the Cambrian explosion invented the phyla, the Ordovician filled them in.\n\nThis is when the sea floor starts to look modern — the first true reef ecosystems built by corals and bryozoans, dense filter-feeding tiers of crinoids and brachiopods, nautiloid predators at the top. It ends abruptly at the *Late Ordovician extinction*, which removes roughly 85% of marine species and is the first of the Big Five.",
+      "links": [
+        { "label": "Wikipedia-GOBE", "url": "https://en.wikipedia.org/wiki/Great_Ordovician_Biodiversification_Event" },
+        { "label": "Wikipedia-Ordovician", "url": "https://en.wikipedia.org/wiki/Ordovician" }
+      ]
+    },
+    {
+      "id": "first-jawed-vertebrates",
+      "name": "First jawed vertebrates",
+      "category": "biological",
+      "startYear": -435997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "**Gnathostomes** — vertebrates with hinged jaws, evolved from the front gill arch — appear by about **436 million years ago**. A set of Silurian fossil beds described from Chongqing and Guizhou, China in 2022 pushed securely identified jawed fish back some 15 million years and produced the oldest articulated specimens, including the tiny shark relative *Fanjingshania*.\n\nJaws turn a filter-feeder into a predator that can bite, grip and process food, and the same developmental machinery later yields teeth. Over 99% of living vertebrates are gnathostomes; the only jawless survivors are lampreys and hagfish.",
+      "links": [
+        { "label": "Wikipedia-Gnathostomata", "url": "https://en.wikipedia.org/wiki/Gnathostomata" },
+        { "label": "Wikipedia-Fanjingshania", "url": "https://en.wikipedia.org/wiki/Fanjingshania" }
+      ]
+    },
+    {
+      "id": "first-land-animals",
+      "name": "First animals on land",
+      "category": "biological",
+      "startYear": -424997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "***Pneumodesmus newmani***, a millipede from Stonehaven, Scotland, dated to about **425 million years ago**, is the oldest animal known to have breathed air — it preserves **spiracles**, the openings of a tracheal system, which only works out of water.\n\nArthropods get ashore first and by a wide margin: millipedes, then arachnids and springtails, colonising a landscape already covered by the low mats of the earliest land plants. Trackways from the Cambrian and Ordovician, such as those at Tumblagooda in Western Australia, hint at still earlier excursions onto beaches, but whether those animals lived on land or merely crossed it is unresolved. Vertebrates follow some 30 million years later.",
+      "links": [
+        { "label": "Wikipedia-Pneumodesmus", "url": "https://en.wikipedia.org/wiki/Pneumodesmus" },
+        { "label": "Wikipedia-Terrestrialization", "url": "https://en.wikipedia.org/wiki/Terrestrial_animal#Terrestrial_invasion" }
+      ]
+    },
+    {
+      "id": "first-insects",
+      "name": "First insects",
+      "category": "biological",
+      "startYear": -399997974,
+      "precision": "mya",
+      "importance": 2,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "Insects are known for certain from the **Rhynie Chert** of Aberdeenshire, Scotland, about **400 million years ago**, which preserves the springtail-like *Rhyniella* and fragments of early insect relatives in silicified Devonian peat.\n\n**Disputed — the earliest record.** *Rhyniognatha hirsti*, a pair of jaws from the same chert, was long cited as the oldest insect and was even read as a winged one; a 2020 restudy reinterpreted it as a **millipede**, removing the strongest early evidence. Molecular clocks, meanwhile, push insect origins back to the Ordovician, ~480 Ma, alongside the first land plants. The fossils and the clocks are 80 million years apart.",
+      "links": [
+        { "label": "Wikipedia-Rhynie chert", "url": "https://en.wikipedia.org/wiki/Rhynie_chert" },
+        { "label": "Wikipedia-Insect evolution", "url": "https://en.wikipedia.org/wiki/Evolution_of_insects" }
+      ]
+    },
+    {
+      "id": "first-tetrapods",
+      "name": "First tetrapods (vertebrates on land)",
+      "category": "biological",
+      "startYear": -394997974,
+      "endYear": -364997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "Lobe-finned fish turn fins into limbs. The sequence runs across the Devonian: trackways with distinct digits at **Zachełmie**, Poland, about **395 Ma**; ***Tiktaalik roseae*** at ~375 Ma from Ellesmere Island, a \"fishapod\" with a neck, a flattened crocodile-like skull and a shoulder capable of propping the body up; then true four-limbed ***Acanthostega*** and ***Ichthyostega*** at ~365 Ma.\n\nThe Zachełmie prints are the awkward part of the story — they predate *Tiktaalik* by 20 million years, which means the transitional forms we have are late-surviving relatives rather than the actual ancestors. *Acanthostega* had eight digits per limb and internal gills: limbs appear to have evolved in the water, for moving through weed-choked shallows, and only later proved useful for walking out of it.",
+      "links": [
+        { "label": "Wikipedia-Tetrapod", "url": "https://en.wikipedia.org/wiki/Tetrapod" },
+        { "label": "Wikipedia-Tiktaalik", "url": "https://en.wikipedia.org/wiki/Tiktaalik" },
+        { "label": "Wikipedia-Acanthostega", "url": "https://en.wikipedia.org/wiki/Acanthostega" }
+      ]
+    },
+    {
+      "id": "insect-flight",
+      "name": "Insect flight",
+      "category": "biological",
+      "startYear": -324997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "The first powered flight by any animal, about **325 million years ago** in the Carboniferous — some 90 million years before pterosaurs. Winged insects appear in the fossil record already diverse, which suggests the innovation itself is older than its earliest preserved examples.\n\nFlight gave insects access to the canopy of the new coal forests, to dispersal across barriers, and to escape from the tetrapods then establishing themselves on land. In the high-oxygen Carboniferous atmosphere some reached sizes impossible since: *Meganeura*, a dragonfly relative, spanned about 70 cm.",
+      "links": [
+        { "label": "Wikipedia-Insect flight", "url": "https://en.wikipedia.org/wiki/Insect_flight" },
+        { "label": "Wikipedia-Meganeura", "url": "https://en.wikipedia.org/wiki/Meganeura" }
+      ]
+    },
+    {
+      "id": "first-amniotes",
+      "name": "First amniotes (the shelled egg)",
+      "category": "biological",
+      "startYear": -317997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "***Hylonomus lyelli***, found inside fossil tree stumps at Joggins, Nova Scotia, about **318 million years ago**, is among the oldest known **amniotes** — tetrapods whose eggs carry their own water supply in a set of internal membranes.\n\nThis is the step that finally cuts vertebrates loose from standing water. Amphibians still had to return to ponds to breed; amniotes could lay inland, and the dry continental interiors of Pangaea opened to them. The group splits almost immediately into **synapsids**, which lead to mammals, and **sauropsids**, which lead to reptiles, dinosaurs and birds — so the two great vertebrate dynasties of the next 300 million years diverge here.",
+      "links": [
+        { "label": "Wikipedia-Amniote", "url": "https://en.wikipedia.org/wiki/Amniote" },
+        { "label": "Wikipedia-Hylonomus", "url": "https://en.wikipedia.org/wiki/Hylonomus" }
+      ]
+    },
+    {
+      "id": "pterosaurs",
+      "name": "Pterosaurs — first flying vertebrates",
+      "category": "biological",
+      "startYear": -227997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "By the Late Triassic, about **228 million years ago**, pterosaurs such as *Eudimorphodon* are flying on a membrane stretched from an enormously elongated fourth finger — the first vertebrates to achieve powered flight, and the only one of the three vertebrate attempts to leave no descendants.\n\nLike winged insects, they appear in the record already fully capable, with no known gliding intermediates. They persist for 160 million years and end with the largest flying animals ever: *Quetzalcoatlus*, with a wingspan around 10–11 metres, alive right up to the K–Pg extinction.",
+      "links": [
+        { "label": "Wikipedia-Pterosaur", "url": "https://en.wikipedia.org/wiki/Pterosaur" },
+        { "label": "Wikipedia-Eudimorphodon", "url": "https://en.wikipedia.org/wiki/Eudimorphodon" }
+      ]
+    },
+    {
+      "id": "first-mammals",
+      "name": "First mammals",
+      "category": "biological",
+      "startYear": -224997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "**Mammaliaforms** — small, shrew-sized, probably nocturnal and insectivorous — appear in the Late Triassic around **225 million years ago**, with *Adelobasileus* and, by ~205 Ma, the much better known *Morganucodon*. Crown-group mammals, the last common ancestor of monotremes, marsupials and placentals, follow around 180 Ma.\n\nThey arrive at almost the same moment as the dinosaurs and then spend 160 million years small. The classic diagnostic is the jaw joint: in mammals two bones of the reptilian jaw hinge migrate into the middle ear, which is why we hear with repurposed jaw bones. Much of what is usually called mammalian — endothermy, fur, milk, large brains relative to body size — is already assembled in this interval, long before mammals get to be big.",
+      "links": [
+        { "label": "Wikipedia-Mammaliaformes", "url": "https://en.wikipedia.org/wiki/Mammaliaformes" },
+        { "label": "Wikipedia-Morganucodon", "url": "https://en.wikipedia.org/wiki/Morganucodon" },
+        { "label": "Wikipedia-Evolution of mammals", "url": "https://en.wikipedia.org/wiki/Evolution_of_mammals" }
+      ]
+    },
+    {
+      "id": "first-birds",
+      "name": "First birds",
+      "category": "biological",
+      "startYear": -149997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "***Archaeopteryx***, from the Solnhofen limestone of Bavaria at about **150 million years ago**, has flight feathers and a wishbone alongside teeth, clawed fingers and a long bony tail. Found two years after *On the Origin of Species*, it became the textbook transitional fossil.\n\nIt is better understood now as one twig among many feathered theropods rather than the single ancestor of birds — feathers long predate flight, having evolved first for insulation and display. The third independent invention of vertebrate flight, after pterosaurs and before bats, and the only dinosaur lineage to survive the *K–Pg extinction*: roughly 11,000 living species of dinosaur remain.",
+      "links": [
+        { "label": "Wikipedia-Archaeopteryx", "url": "https://en.wikipedia.org/wiki/Archaeopteryx" },
+        { "label": "Wikipedia-Origin of birds", "url": "https://en.wikipedia.org/wiki/Origin_of_birds" }
+      ]
+    },
+    {
+      "id": "first-flowering-plants",
+      "name": "First flowering plants",
+      "category": "biological",
+      "startYear": -129997974,
+      "precision": "mya",
+      "importance": 2,
+      "disputed": true,
+      "tags": ["global"],
+      "descriptionMd": "**Angiosperms** appear unambiguously in the Early Cretaceous: distinctive pollen from about **135 million years ago**, and the complete fossil plant *Archaefructus* from Liaoning, China at ~125 Ma. They then spread and diversify faster than any plant group before them.\n\n**Disputed — the origin.** Darwin called their sudden appearance and rapid diversification *\"an abominable mystery\"*, and it is not fully resolved. Molecular clocks put the origin in the Jurassic or even the Triassic, tens of millions of years before any accepted fossil, implying a long cryptic early history that has left no trace. The flower itself is the innovation: by paying insects to carry pollen between individuals, plants stopped broadcasting it on the wind and could reproduce reliably while scattered and rare.",
+      "links": [
+        { "label": "Wikipedia-Flowering plant", "url": "https://en.wikipedia.org/wiki/Flowering_plant" },
+        { "label": "Wikipedia-Abominable mystery", "url": "https://en.wikipedia.org/wiki/Abominable_mystery" },
+        { "label": "Wikipedia-Archaefructus", "url": "https://en.wikipedia.org/wiki/Archaefructus" }
+      ]
+    },
+    {
+      "id": "cretaceous-terrestrial-revolution",
+      "name": "Cretaceous Terrestrial Revolution",
+      "category": "biological",
+      "startYear": -124997974,
+      "endYear": -79997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "Between roughly **125 and 80 million years ago** the land is rebuilt around flowers. Angiosperms displace conifers and ferns across much of the world, and the groups that live with them radiate in step: bees, ants, termites, butterflies and moths, modern birds, lizards, snakes, and the mammal lineages that will inherit the Cenozoic.\n\nIt is sometimes abbreviated **KTR**, and it matters for how the K–Pg extinction is read: the modern terrestrial biota was largely assembled *before* the asteroid, not after it. The impact removed the non-avian dinosaurs from an ecosystem that was already recognisably ours.",
+      "links": [
+        { "label": "Wikipedia-Cretaceous Terrestrial Revolution", "url": "https://en.wikipedia.org/wiki/Cretaceous_Terrestrial_Revolution" }
+      ]
+    },
+    {
+      "id": "first-bees",
+      "name": "First bees and insect pollination",
+      "category": "biological",
+      "startYear": -99997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "***Melittosphex burmensis***, preserved in Burmese amber at about **100 million years ago**, is the oldest known bee — a wasp that has taken up pollen, with branched body hairs for carrying it.\n\nBees are a direct consequence of flowers, and then a cause of more of them: the tighter the coupling between a plant and its pollinator, the more reproductively isolated populations become, and the faster both lineages split. The flowering-plant and pollinating-insect radiations of the Cretaceous are best read as a single feedback loop rather than two parallel events.",
+      "links": [
+        { "label": "Wikipedia-Melittosphex", "url": "https://en.wikipedia.org/wiki/Melittosphex" },
+        { "label": "Wikipedia-Pollination", "url": "https://en.wikipedia.org/wiki/Pollination" }
+      ]
+    },
+    {
+      "id": "grasslands-spread",
+      "name": "Grasslands spread",
+      "category": "biological",
+      "startYear": -24997974,
+      "endYear": -4997974,
+      "precision": "mya",
+      "importance": 2,
+      "tags": ["global"],
+      "descriptionMd": "Grasses themselves are old — phytoliths recovered from dinosaur coprolites in India show they existed by ~70 Ma — but grass*lands* are young. Open, grass-dominated biomes spread across every continent between roughly **25 and 5 million years ago**, as the Miocene world cooled, dried and became more seasonal.\n\nThe consequences run through the rest of the timeline. Grasses grow from the base and regrow after being cropped, which makes them uniquely able to sustain large grazing herds; mammals answer with high-crowned teeth that resist the silica in grass blades, longer legs for open country, and herd behaviour. Savanna is the habitat the hominin lineage emerges into, and every domesticated cereal is a grass.",
+      "links": [
+        { "label": "Wikipedia-Grassland", "url": "https://en.wikipedia.org/wiki/Grassland" },
+        { "label": "Wikipedia-Poaceae", "url": "https://en.wikipedia.org/wiki/Poaceae" }
+      ]
+    },
+    {
+      "id": "c4-expansion",
+      "name": "C4 plant expansion",
+      "category": "biological",
+      "startYear": -7997974,
+      "endYear": -2997974,
+      "precision": "mya",
+      "importance": 3,
+      "tags": ["global"],
+      "descriptionMd": "Between about **8 and 3 million years ago**, grasses using **C4 photosynthesis** — a mechanism that concentrates CO₂ around the fixing enzyme and so wastes far less water and carbon in hot, dry, low-CO₂ conditions — take over the seasonally arid tropics and subtropics.\n\nThe expansion is recorded worldwide as a sharp shift in carbon isotopes in soil carbonates and in fossil tooth enamel, because C4 plants fractionate carbon differently from C3 plants. That enamel record is also how we know what early hominins ate: the shift toward a C4 signature in australopithecine teeth is read as a move onto savanna foods — grasses, sedges, or the animals eating them. Maize, sugarcane and sorghum are C4; wheat and rice are not.",
+      "links": [
+        { "label": "Wikipedia-C4 carbon fixation", "url": "https://en.wikipedia.org/wiki/C4_carbon_fixation" },
+        { "label": "Wikipedia-Miocene", "url": "https://en.wikipedia.org/wiki/Miocene" }
+      ]
+    },
+    {
+      "id": "egypt-ancient",
+      "name": "Ancient Egypt",
+      "category": "cultural",
+      "startYear": -3099,
+      "endYear": -29,
+      "precision": "year",
+      "importance": 2,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 3100 – 30 BCE.** Just over three thousand years of continuous Egyptian state tradition along the lower Nile, from the unification of Upper and Lower Egypt under **Narmer** to the death of **Cleopatra VII** and Rome's annexation of the country as the province of *Aegyptus*. Egyptologists divide it into three high points — the **Old**, **Middle** and **New Kingdoms** — separated by *Intermediate Periods* of division, followed by the **Late**, **Macedonian** and **Ptolemaic** phases. No two reference works agree on the boundary dates; the figures used across these events are the conventional (Shaw / Oxford) chronology, and competing schemes move individual boundaries by decades, occasionally by a century.",
+      "links": [
+        { "label": "Wikipedia-Ancient Egypt", "url": "https://en.wikipedia.org/wiki/Ancient_Egypt" },
+        {
+          "label": "Wikipedia-Periodization",
+          "url": "https://en.wikipedia.org/wiki/Periodization_of_ancient_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-predynastic",
+      "name": "Predynastic Egypt (Naqada)",
+      "category": "cultural",
+      "startYear": -3999,
+      "endYear": -3149,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "disputed": true,
+      "descriptionMd": "**c. 4000 – c. 3150 BCE.** The Chalcolithic **Naqada culture** of Upper Egypt, running through its Naqada I, II and III phases. Gold from the Eastern Desert and surpluses from floodplain agriculture funded craft specialisation well ahead of Lower Egypt, and by Naqada III the valley had consolidated into the proto-states that the First Dynasty inherited. Dates are soft: Wikipedia gives *c. 4000–3000 BCE*, while a 2013 Oxford radiocarbon study puts the start between **3800 and 3700 BCE** and the end at **c. 3100 BCE**. Shown here as 4000–3150 BCE so it meets the Early Dynastic Period.",
+      "links": [
+        { "label": "Wikipedia-Naqada culture", "url": "https://en.wikipedia.org/wiki/Naqada_culture" },
+        {
+          "label": "Wikipedia-Prehistoric Egypt",
+          "url": "https://en.wikipedia.org/wiki/Prehistoric_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-hieroglyphs",
+      "name": "Hieroglyphs invented",
+      "category": "cultural",
+      "startYear": -3249,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 3250 BCE (33rd century).** Hieroglyphic writing emerges from proto-literate symbol systems in the Naqada III period; the first fully decipherable Egyptian *sentence* comes nearly five centuries later, in the 28th century BCE under the Second Dynasty. It is one of only four writing systems thought to have been invented without outside influence — the others being cuneiform, Chinese characters and Mayan script — and by way of Proto-Sinaitic it is an ancestor of the Phoenician alphabet, and so of the Latin, Cyrillic, Arabic and Brahmic scripts. The script stayed in monumental use for some 3,600 years, and the ability to read it was lost in the 5th century CE.",
+      "links": [
+        {
+          "label": "Wikipedia-Egyptian hieroglyphs",
+          "url": "https://en.wikipedia.org/wiki/Egyptian_hieroglyphs"
+        }
+      ]
+    },
+    {
+      "id": "egypt-unification",
+      "name": "Unification of Egypt (Narmer)",
+      "category": "cultural",
+      "startYear": -3099,
+      "precision": "year",
+      "importance": 2,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 3100 BCE.** **Narmer**, whom most Egyptologists identify with the Menes of later king lists, is credited with joining Upper and Lower Egypt into a single kingdom and founding the **First Dynasty** — the start of dynastic Egypt. The evidence is iconographic rather than narrative (above all the Narmer Palette, showing him in both the white crown of Upper and the red crown of Lower Egypt), and unification was in practice a process rather than an event: his predecessors Ka and Scorpion II already ruled much of the valley. His regnal dates are not fixed; *fl. c. 3100 BCE* is the usual figure.",
+      "links": [
+        { "label": "Wikipedia-Narmer", "url": "https://en.wikipedia.org/wiki/Narmer" },
+        {
+          "label": "Wikipedia-Early Dynastic Egypt",
+          "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-early-dynastic",
+      "name": "Early Dynastic (Egypt)",
+      "category": "cultural",
+      "startYear": -3149,
+      "endYear": -2685,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 3150 – 2686 BCE.** The First and Second Dynasties, ruling a newly unified country from **Memphis**, at the head of the Delta. The apparatus that defines pharaonic Egypt is assembled here: royal titulary, a centralised administration with writing used for accounting, large mastaba tombs at Abydos and Saqqara, and the cult of the king as Horus. Also called the Archaic or Thinite period, after Thinis, the home town of the First Dynasty.",
+      "links": [
+        {
+          "label": "Wikipedia-Early Dynastic Egypt",
+          "url": "https://en.wikipedia.org/wiki/Early_Dynastic_Period_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-old-kingdom",
+      "name": "Old Kingdom (Egypt)",
+      "category": "cultural",
+      "startYear": -2685,
+      "endYear": -2180,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa"],
+      "descriptionMd": "**2686 – 2181 BCE.** The Third to Sixth Dynasties: the **Age of the Pyramids**. A strongly centralised state at Memphis, with the king a living god able to command the labour and wealth of the whole country, poured that surplus into monumental stone — Djoser's step pyramid at Saqqara, Sneferu's experiments at Meidum and Dahshur, and the Giza pyramids of Khufu, Khafre and Menkaure. Little survives besides the monuments and their inscriptions, so the period's history is, as Egyptologists put it, written in stone. It ends in fragmentation as provincial governors accumulate power.",
+      "links": [
+        { "label": "Wikipedia-Old Kingdom", "url": "https://en.wikipedia.org/wiki/Old_Kingdom_of_Egypt" }
+      ]
+    },
+    {
+      "id": "egypt-djoser-pyramid",
+      "name": "Step Pyramid of Djoser",
+      "category": "cultural",
+      "startYear": -2649,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 2650 BCE (27th century).** The six-tier step pyramid built at **Saqqara** for the Third Dynasty king **Djoser** — the first Egyptian pyramid and the earliest colossal cut-stone building anywhere. It stood 62.5 m, was faced in polished white limestone, and went through several redesigns from an original mastaba plan; tradition credits the architect **Imhotep**. Only a century separates it from the Great Pyramid. Dates for Djoser's reign are not firm, and some Egyptologists argue the nearby Gisr el-Mudir enclosure wall is older still.",
+      "links": [
+        {
+          "label": "Wikipedia-Pyramid of Djoser",
+          "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+        }
+      ]
+    },
+    {
+      "id": "egypt-great-pyramid",
+      "name": "Great Pyramid of Giza",
+      "category": "cultural",
+      "startYear": -2599,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 2600 BCE,** over roughly 26 years. The tomb of the Fourth Dynasty pharaoh **Khufu**, built from some 2.3 million blocks totalling about 6 million tonnes, originally 146.6 m tall — the tallest structure built by humans for more than 3,700 years. It is the oldest of the Seven Wonders of the Ancient World and the only one still largely standing; the smooth limestone casing was later stripped, leaving the stepped core visible today. No single account of how it was built commands consensus.",
+      "links": [
+        {
+          "label": "Wikipedia-Great Pyramid",
+          "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+        }
+      ]
+    },
+    {
+      "id": "egypt-first-intermediate",
+      "name": "First Intermediate (Egypt)",
+      "category": "cultural",
+      "startYear": -2180,
+      "endYear": -2054,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 2181 – c. 2055 BCE.** About 125 years in which central authority collapsed and Egypt was ruled from two rival seats: **Heracleopolis** in the north and **Thebes** in the south. Very little monumental evidence survives, which is why it was long called a dark age — a label Ludwig Morenz rejected, proposing *Period of Regions* instead, since local centres in fact flourished. It closes when the Theban king **Mentuhotep II** conquers the north and reunifies the country, opening the Middle Kingdom.",
+      "links": [
+        {
+          "label": "Wikipedia-First Intermediate",
+          "url": "https://en.wikipedia.org/wiki/First_Intermediate_Period_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-middle-kingdom",
+      "name": "Middle Kingdom (Egypt)",
+      "category": "cultural",
+      "startYear": -2054,
+      "endYear": -1649,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa"],
+      "disputed": true,
+      "descriptionMd": "**c. 2055 – c. 1650 BCE.** Egypt reunified under the late Eleventh Dynasty and governed, from the Twelfth, out of el-Lisht: a period of consolidation rather than expansion, with Nubia annexed to the second cataract, large irrigation works in the Faiyum, and the classical form of the written language that later scribes treated as the standard. **Osiris** becomes the central figure of popular religion. The end date is genuinely unsettled — including the whole Thirteenth Dynasty gives **c. 1650 BCE** (used here), stopping at Merneferre Ay gives **c. 1700 BCE**, and some sources run the period 2040–1782 BCE instead.",
+      "links": [
+        {
+          "label": "Wikipedia-Middle Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Middle_Kingdom_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-second-intermediate",
+      "name": "Second Intermediate (Hyksos)",
+      "category": "cultural",
+      "startYear": -1649,
+      "endYear": -1549,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa", "asia"],
+      "disputed": true,
+      "descriptionMd": "**c. 1650 – c. 1550 BCE.** Egypt divides again, and for the first time part of it is ruled by outsiders: the **Hyksos**, of West Asian origin, hold the Delta as the Fifteenth Dynasty from **Avaris**, while a Theban line governs the south. Manetho casts them as brutal invaders, but the settlement may have been largely peaceful, and the period brought the composite bow, the horse-drawn chariot and new bronze-working into Egypt. The Theban Seventeenth Dynasty eventually drives them out, and the reaction against foreign rule shapes the expansionist New Kingdom. Egyptology has no agreed definition of the period; some sources date it 1782–1550 BCE.",
+      "links": [
+        {
+          "label": "Wikipedia-Second Intermediate",
+          "url": "https://en.wikipedia.org/wiki/Second_Intermediate_Period_of_Egypt"
+        },
+        { "label": "Wikipedia-Hyksos", "url": "https://en.wikipedia.org/wiki/Hyksos" }
+      ]
+    },
+    {
+      "id": "egypt-new-kingdom",
+      "name": "New Kingdom (Egypt)",
+      "category": "cultural",
+      "startYear": -1549,
+      "endYear": -1068,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa", "asia"],
+      "descriptionMd": "**c. 1550 – c. 1069 BCE.** The Eighteenth to Twentieth Dynasties, and Egypt at its most powerful — the *Egyptian Empire*, reaching its greatest territorial extent with conquests up the Levant and deep into Nubia. It holds Hatshepsut, Thutmose III, Akhenaten's religious upheaval, Tutankhamun, and the Ramesside pharaohs who gave the later part of the period its name. Radiocarbon dating places its start between **1570 and 1544 BCE**; Wikipedia's dynasty table runs it to **1077** rather than 1069 BCE. It ends in the slow unravelling that followed the Late Bronze Age collapse and the Sea Peoples' invasions.",
+      "links": [
+        { "label": "Wikipedia-New Kingdom", "url": "https://en.wikipedia.org/wiki/New_Kingdom_of_Egypt" }
+      ]
+    },
+    {
+      "id": "egypt-amarna",
+      "name": "Amarna period (Akhenaten)",
+      "category": "cultural",
+      "startYear": -1352,
+      "endYear": -1335,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "disputed": true,
+      "descriptionMd": "**c. 1353 – 1336 BCE.** **Akhenaten**, tenth king of the Eighteenth Dynasty, abandoned Egypt's traditional polytheism for worship centred on the sun-disc **Aten**, moved the capital from Thebes to a new city at **Akhetaten** (modern Amarna), and licensed a radically naturalistic court art. Whether the reform was true monotheism or something nearer monolatry is still argued. It did not outlive him: his monuments were dismantled, his name struck from the king lists, and traditional religion restored under his successor Tutankhamun. His reign is dated either 1353–1336 or 1351–1334 BCE.",
+      "links": [
+        { "label": "Wikipedia-Akhenaten", "url": "https://en.wikipedia.org/wiki/Akhenaten" },
+        {
+          "label": "Wikipedia-Amarna Period",
+          "url": "https://en.wikipedia.org/wiki/Amarna_Period"
+        }
+      ]
+    },
+    {
+      "id": "egypt-ramesses-ii",
+      "name": "Reign of Ramesses II",
+      "category": "cultural",
+      "startYear": -1278,
+      "endYear": -1212,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "descriptionMd": "**1279 – 1213 BCE.** Sixty-six years on the throne, the longest documented reign of any pharaoh, and the high-water mark of the Nineteenth Dynasty. **Ramesses the Great** founded a new capital at Pi-Ramesses in the Delta, fought at least fifteen campaigns — reasserting Egyptian control over Canaan and Phoenicia, and fighting the Hittites to a draw at Kadesh — and built on a scale nobody matched, including Abu Simbel and the Ramesseum. Later pharaohs prayed for his longevity; Greek tradition knew him as **Ozymandias**.",
+      "links": [
+        { "label": "Wikipedia-Ramesses II", "url": "https://en.wikipedia.org/wiki/Ramesses_II" }
+      ]
+    },
+    {
+      "id": "egypt-kadesh",
+      "name": "Battle of Kadesh",
+      "category": "cultural",
+      "startYear": -1273,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa", "asia"],
+      "descriptionMd": "**May 1274 BCE.** **Ramesses II** against **Muwatalli II** of the Hittites on the Orontes, near the modern Lebanon–Syria border. Ambushed and surrounded after being outmanoeuvred, Ramesses personally charged through the Hittite line and, reinforced by a rearguard, recovered a stalemate — which he then commemorated across Egypt as a triumph. It is the earliest pitched battle whose tactics and formations are known in detail, and with 5,000–6,000 chariots engaged, probably the largest chariot battle ever fought. The date follows the standard *low* Egyptian chronology; the high chronology puts it about twenty years earlier.",
+      "links": [
+        { "label": "Wikipedia-Battle of Kadesh", "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh" }
+      ]
+    },
+    {
+      "id": "egypt-third-intermediate",
+      "name": "Third Intermediate (Egypt)",
+      "category": "cultural",
+      "startYear": -1068,
+      "endYear": -663,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "descriptionMd": "**c. 1069 – 664 BCE.** Four centuries of fragmentation after the New Kingdom: the Twenty-first Dynasty at Tanis sharing power with the Theban high priests of Amun, then Libyan dynasties in the Delta, then rival kings ruling simultaneously from several cities. Kushite rulers from the south reunified the country late in the period as the Twenty-fifth Dynasty, only to lose it to the Assyrian invasions of Esarhaddon and Ashurbanipal, which close the period. Some sources end it at 653 rather than 664 BCE.",
+      "links": [
+        {
+          "label": "Wikipedia-Third Intermediate",
+          "url": "https://en.wikipedia.org/wiki/Third_Intermediate_Period_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-kushite-dynasty",
+      "name": "Kushite (25th) Dynasty",
+      "category": "cultural",
+      "startYear": -743,
+      "endYear": -655,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa"],
+      "descriptionMd": "**744 – 656 BCE.** Pharaohs from the **Kingdom of Kush**, in what is now northern Sudan, ruled part or all of Egypt for nearly a century from their spiritual capital at **Napata**. Their reunification of Lower Egypt, Upper Egypt and Kush produced the largest Egyptian empire since the New Kingdom, and they governed as conspicuous traditionalists — using the Egyptian language and script, restoring temples, and reviving pyramid building, which had lapsed since the Middle Kingdom, on a large scale in Nubia. They fell to the Assyrian conquest of Egypt, which marks the start of the Late Period. The popular label *Black Pharaohs* is criticised by scholars for implying other dynasties lacked southern ancestry.",
+      "links": [
+        {
+          "label": "Wikipedia-25th Dynasty",
+          "url": "https://en.wikipedia.org/wiki/Twenty-fifth_Dynasty_of_Egypt"
+        },
+        { "label": "Wikipedia-Kingdom of Kush", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush" }
+      ]
+    },
+    {
+      "id": "egypt-late-period",
+      "name": "Late Period (Egypt)",
+      "category": "cultural",
+      "startYear": -663,
+      "endYear": -331,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa", "asia"],
+      "descriptionMd": "**664 – 332 BCE.** The last stretch of native rule, interleaved with foreign occupation. The Twenty-sixth (Saite) Dynasty — installed as Assyrian vassals and soon independent — presided over a deliberate archaising revival of Old Kingdom art and religion. Persia then annexed Egypt in 525 BCE; a revolt restored native kings for some sixty years, before a second Persian conquest in 343 BCE held the country until Alexander arrived. The period ends with the last Egyptian dynasty of antiquity.",
+      "links": [
+        { "label": "Wikipedia-Late Period", "url": "https://en.wikipedia.org/wiki/Late_Period_of_Egypt" }
+      ]
+    },
+    {
+      "id": "egypt-persian-conquest",
+      "name": "Persian conquest of Egypt",
+      "category": "cultural",
+      "startYear": -524,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa", "asia"],
+      "descriptionMd": "**525 BCE.** **Cambyses II** of Persia defeated the Egyptian army at **Pelusium** and had himself crowned pharaoh, making Egypt a satrapy of the **Achaemenid Empire** — the Twenty-seventh Dynasty, or First Egyptian Satrapy, which lasted until Amyrtaeus's revolt in 404 BCE. A second Achaemenid occupation followed as the Thirty-first Dynasty, 343–332 BCE. After nearly 2,600 years of rule by Egyptian dynasties, the country was now a province governed from abroad — a reversal that native revolts undid only briefly, between 404 and 343 BCE, before Persia returned and Alexander followed.",
+      "links": [
+        {
+          "label": "Wikipedia-27th Dynasty",
+          "url": "https://en.wikipedia.org/wiki/Twenty-seventh_Dynasty_of_Egypt"
+        },
+        {
+          "label": "Wikipedia-Achaemenid conquest",
+          "url": "https://en.wikipedia.org/wiki/Achaemenid_conquest_of_Egypt"
+        }
+      ]
+    },
+    {
+      "id": "egypt-alexander",
+      "name": "Alexander conquers Egypt",
+      "category": "cultural",
+      "startYear": -331,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa", "europe"],
+      "descriptionMd": "**332 BCE.** **Alexander the Great** took Egypt from the Persians without a battle during his Achaemenid campaign, was acknowledged as pharaoh, and founded **Alexandria** on the Mediterranean coast — a Greek city that became the capital and, for centuries, one of the Mediterranean's great centres of learning and trade. On his death in 323 BCE his empire broke apart among his generals, and Egypt fell to Ptolemy.",
+      "links": [
+        {
+          "label": "Wikipedia-Alexander the Great",
+          "url": "https://en.wikipedia.org/wiki/Alexander_the_Great"
+        },
+        { "label": "Wikipedia-Alexandria", "url": "https://en.wikipedia.org/wiki/Alexandria" }
+      ]
+    },
+    {
+      "id": "egypt-ptolemaic",
+      "name": "Ptolemaic Kingdom",
+      "category": "cultural",
+      "startYear": -304,
+      "endYear": -29,
+      "precision": "year",
+      "importance": 3,
+      "tags": ["africa", "europe"],
+      "descriptionMd": "**305 – 30 BCE.** **Ptolemy I Soter**, one of Alexander's generals, declared himself ruler of Egypt in 305 BCE, beginning the longest and last dynasty of ancient Egypt — nearly three centuries of Greek rule from Alexandria. The Ptolemies took the title of pharaoh and were portrayed in Egyptian dress on public monuments, while keeping a thoroughly Hellenistic court and reserving military, political and economic power for a Greek elite. At its height under Ptolemy III the kingdom was the wealthiest of Alexander's successor states and the greatest power in the Mediterranean; from the mid-second century dynastic strife and dependence on Rome wore it down. It ends with **Cleopatra VII**.",
+      "links": [
+        {
+          "label": "Wikipedia-Ptolemaic Kingdom",
+          "url": "https://en.wikipedia.org/wiki/Ptolemaic_Kingdom"
+        }
+      ]
+    },
+    {
+      "id": "egypt-library-alexandria",
+      "name": "Library of Alexandria",
+      "category": "cultural",
+      "startYear": -279,
+      "precision": "year",
+      "importance": 4,
+      "tags": ["africa", "europe"],
+      "disputed": true,
+      "descriptionMd": "**c. 280 BCE.** The Great Library, part of the **Mouseion** research institution at Alexandria, was perhaps proposed to Ptolemy I by the exiled Athenian Demetrius of Phalerum, but probably not actually built until the reign of his son **Ptolemy II Philadelphus** (283–246 BCE) — hence the approximate date here. Aggressive royal text-buying built a collection variously estimated at 40,000 to 700,000 scrolls. Eratosthenes measured the Earth's circumference here to within a few hundred kilometres; Callimachus compiled what may be the first library catalogue. Its decline was gradual, not a single fire: a purge of scholars in 145 BCE, damage during Caesar's civil war in 48 BCE, and a long fade under Roman funding, with the end probably coming in the Palmyrene war of 270–275 CE.",
+      "links": [
+        {
+          "label": "Wikipedia-Library of Alexandria",
+          "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+        }
+      ]
+    },
+    {
+      "id": "egypt-roman-annexation",
+      "name": "Roman annexation of Egypt",
+      "category": "cultural",
+      "startYear": -29,
+      "precision": "year",
+      "importance": 2,
+      "tags": ["africa", "europe", "eurafrica"],
+      "descriptionMd": "**30 BCE.** After Octavian's victory at **Actium** the year before, **Cleopatra VII** died and Egypt was annexed as the Roman province of *Aegyptus*, the last independent Hellenistic state to fall. Three thousand years of Egyptian dynastic rule ended; Roman emperors were depicted as pharaohs for another three centuries. The province became one of Rome's richest, the empire's grain supply, and remained Greek-speaking in government and trade until the Muslim conquest of 641 CE.",
+      "links": [
+        { "label": "Wikipedia-Roman Egypt", "url": "https://en.wikipedia.org/wiki/Roman_Egypt" },
+        { "label": "Wikipedia-Cleopatra", "url": "https://en.wikipedia.org/wiki/Cleopatra" }
+      ]
     }
   ]
 }

@@ -31,7 +31,11 @@ year is reached.  Assume a window height (in pixels or inches) the typical size
 of a laptop screen and map the current zoom level to that size.  the user can
 then scroll throug time at that level
 
-The granularity of events increases as the user zooms in.
+The granularity of events increases as the user zooms in.  This falls out of
+how events are selected rather than being scheduled: each column is filled with
+the highest-priority events that fit without overlapping, so zooming in gives
+every event more room and lets less important ones in.  See "What gets drawn" in
+the README.
 
 The geological time scale has multiple columes to show the eon, era, period, epoch, and age.  
 The boxes for each are outlined and colored, using the standard colors.  
@@ -121,8 +125,5 @@ Has significant geological events.
 "continue with the deeptimeline project"
 
 Scroll bar to show location in time line.
-
-Importance level selector.  Tied to the zoom level but can be individually controlled.  
-Locked / unlocked.  
 
 Ingest data.

@@ -21,11 +21,24 @@ centuries have moved.
 | Geological time scale | Eon / era / period / epoch / age, in official ICS colours |
 
 **Zoom.** Level 1 shows the entire 4.54-billion-year span; each level halves the
-visible span down to about one year (~33 levels). Events carry an *importance*
-tier that maps to the coarsest zoom at which they appear, so detail thickens as
-you zoom in rather than all arriving at once. The GTS columns re-flow as you
+visible span down to about one year (~33 levels). The GTS columns re-flow as you
 zoom — a column holding a single long span renders its label vertically and
 narrows; columns whose divisions are too short to label collapse.
+
+**What gets drawn.** Three separate decisions. *Geometry* picks each event's
+presentation: an event whose duration is at least 16px tall is drawn as a bar at
+its true extent, a shorter one becomes a point marker, and one taller than three
+screens is dropped — past that both ends are off-screen and the GTS column is
+what gives context. *Priority* — the *importance* tier, then duration — decides
+who wins when a column runs out of room; importance is an ordering, so no event
+is hidden merely for its tier. *Detail* is the user's clutter control, setting
+how tightly events may pack and how many tracks a column may open; even its
+`max` setting is capped, because tracks divide a column's width and past a few
+of them the labels are too narrow to read. Bars and markers pack into separate
+tracks laid side by side, so a marker is never drawn on top of a bar; the bar
+stack takes a fixed share per track and the markers take the rest, because a
+bar label wraps while a marker's ellipsizes. Detail thickens as you zoom in
+because each event gets more room, not because a threshold is crossed.
 
 Also: full-text search over event names and tags, tag filtering, a scrollbar
 showing where you are in time, and Markdown popups with links to sources.

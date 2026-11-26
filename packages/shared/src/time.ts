@@ -73,15 +73,6 @@ export function zoomToFit(durationYears: number, marginFactor = 1.2): number {
   return Math.min(MAX_ZOOM, Math.max(1, z));
 }
 
-/**
- * Coarsest zoom level at which an event of the given importance tier should
- * appear. Importance 1 (most significant) is visible from level 1; each tier
- * down requires roughly four more zoom levels of detail.
- */
-export function minZoomForImportance(importance: number): number {
-  return Math.max(1, 1 + (importance - 1) * 4);
-}
-
 // --- event positioning -----------------------------------------------------
 
 /** Start/end of an event on the BP axis. For a point event, start === end. */
@@ -127,6 +118,53 @@ export function formatEventTime(event: DtlEvent): string {
     day: event.startDay,
     time: event.startTime,
   });
+}
+
+/**
+ * Format a years-before-present value for a readout covering `span` years.
+ *
+ * Unlike {@link formatYearWithPrecision}, which renders an event at the
+ * precision its *data* was recorded at, this picks units from the magnitude of
+ * the value and decimals from how much time is on screen. A fixed precision
+ * cannot do both jobs: rendering the visible range at "mya" reports anything
+ * inside the last half-million years as "0 million years ago", which is most of
+ * human history.
+ */
+const MAX_DECIMALS = 3;
+
+export function formatBpForSpan(bp: number, span: number): string {
+  if (bp <= 0) return "present";
+  // Zoomed in far enough that calendar years are the useful unit, whatever the
+  // magnitude: "48075 BCE" beats "50.1 thousand years ago" at a 1000-year span.
+  // Round: the viewport's edges land on fractional years, and a readout saying
+  // "1503.6379409714125 CE" helps nobody.
+  if (span < 2_000) return formatCalendarYear(Math.round(bpToYear(bp)));
+
+  // Largest unit that is both appropriate to the magnitude and fine enough to
+  // resolve `span`. The resolution test matters: at a 100,000-year span,
+  // "billion" cannot separate the two ends of the range within the decimal cap
+  // below, so the readout would print the same string twice.
+  const found = ([
+    [1_000_000_000, "billion"],
+    [1_000_000, "million"],
+    [1_000, "thousand"],
+  ] as const).find(
+    ([scale]) => bp >= scale && span >= scale / 10 ** MAX_DECIMALS,
+  );
+  if (!found) return formatCalendarYear(Math.round(bpToYear(bp)));
+  const [scale, unit] = found;
+
+  // Enough decimals that a step of `span` moves the last digit, capped so the
+  // number stays readable; +2 keeps the headline "4.54 billion years ago".
+  const decimals = Math.min(
+    MAX_DECIMALS,
+    Math.max(0, Math.ceil(Math.log10(scale / span)) + 2),
+  );
+  const n = (bp / scale).toFixed(decimals);
+  const trimmed = n.includes(".")
+    ? n.replace(/0+$/, "").replace(/\.$/, "")
+    : n;
+  return `${trimmed} ${unit} years ago`;
 }
 
 export interface DateParts {
